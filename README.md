@@ -6,6 +6,13 @@ I'm a product manager and graduate student exploring the intersection of compute
 
 I bring a background in business, finance, and product management, with experience building enterprise AI products and working on technology initiatives at **JPMorgan Chase**. I'm currently pursuing an **M.S. in Computer Science & Artificial Intelligence at Boston University** to deepen my understanding of the foundations behind the systems and products I work with.
 
+<img width="900" height="400" alt="product manager" src="https://github.com/user-attachments/assets/236c00c6-eb21-4a82-b43a-04dec0abb385" />
+<img width="175" height="100" alt="bu" src="https://github.com/user-attachments/assets/b85f8876-23f7-44e2-8ceb-61c0faf80680" />
+<img width="175" height="100" alt="accalogo" src="https://github.com/user-attachments/assets/b47e6ebe-e48a-4071-a191-85fb50b13c2b" />
+<img width="175" height="100" alt="terry" src="https://github.com/user-attachments/assets/a4a95b20-909c-4a19-bad2-e7a56ea42228" />
+<img width="175" height="100" alt="jpmc" src="https://github.com/user-attachments/assets/c3411780-c9cc-4596-8221-dbf76eb6cf33" />
+<img width="175" height="100" alt="PwC-PricewaterhouseCoopers-Logo" src="https://github.com/user-attachments/assets/f9079b06-5000-4bd0-a8ad-c49f01d08349" />
+
 ### 🎓 Background
 
 - **Education:** M.S. in Computer Science & Artificial Intelligence, Boston University (in progress); MBA; ACCA member.
