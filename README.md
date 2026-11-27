@@ -1,6 +1,6 @@
 # About_me
 
-Hi, I'm Pradip 👋
+Hi, I'm Pradip
 
 I'm a product manager and graduate student exploring the intersection of computer science, artificial intelligence, and finance.
 
@@ -8,13 +8,13 @@ I bring a background in business, finance, and product management, with experien
 
 <img width="900" height="500" alt="product manager" src="https://github.com/user-attachments/assets/236c00c6-eb21-4a82-b43a-04dec0abb385" />
 
-### 🎓 Background
+###  Background
 
 - **Education:** M.S. in Computer Science & Artificial Intelligence, Boston University (in progress); MBA; ACCA member.
 - **Professional experience:** Product management across payments, financial technology, data, and AI-driven products.
 - **AI product experience:** Contributed to the development and launch of enterprise AI applications, including LLM-powered experiences and intelligent search solutions.
 
-### 🔍 Technical Interests
+###  Technical Interests
 
 I'm particularly interested in:
 
@@ -25,9 +25,9 @@ I'm particularly interested in:
 - Data engineering and event-driven systems
 - Payment infrastructure and financial technology
 
-### 💻 Technologies & Areas I'm Developing
+### Technologies & Areas I'm Developing
 
-I'm building my technical foundation and expanding my knowledge across:
+ I'm building my technical foundation and expanding my knowledge across:
 
 - **Programming:** Java, Python, and programming fundamentals
 - **Computer Science:** Object-oriented programming, data structures, algorithms, and systems fundamentals
@@ -35,7 +35,7 @@ I'm building my technical foundation and expanding my knowledge across:
 - **Data & Infrastructure:** Databases, distributed systems, APIs, and cloud technologies
 - **AI:** Machine learning, generative AI, and intelligent applications
 
-### 🛠️ Problems & Projects That Interest Me
+### Problems & Projects That Interest Me
 
 I'm interested in understanding how technology works beneath the surface and how complex systems can be designed to solve real-world problems.
 
@@ -46,12 +46,10 @@ Some areas I'd like to explore further include:
 - Exploring how distributed architectures and event-driven systems support modern applications.
 - Applying data and machine learning to improve products and decision-making.
 
-### 🎯 Current Goals
+### Current Goals
 
 My current focus is strengthening my computer science fundamentals, becoming a more capable programmer, and deepening my understanding of software and systems architecture.
 
 Longer term, I want to combine my experience in product management and financial technology with stronger technical capabilities to help build intelligent, scalable, and impactful technology products.
 
 ---
-
-*Always learning, building, and exploring.* 🚀
