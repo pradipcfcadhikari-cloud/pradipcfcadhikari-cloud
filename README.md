@@ -10,8 +10,7 @@ I bring a background in business, finance, and product management, with experien
 <img width="175" height="100" alt="bu" src="https://github.com/user-attachments/assets/b85f8876-23f7-44e2-8ceb-61c0faf80680" />
 <img width="175" height="100" alt="accalogo" src="https://github.com/user-attachments/assets/b47e6ebe-e48a-4071-a191-85fb50b13c2b" />
 <img width="175" height="100" alt="terry" src="https://github.com/user-attachments/assets/a4a95b20-909c-4a19-bad2-e7a56ea42228" />
-<img width="175" height="100" alt="jpmc" src="https://github.com/user-attachments/assets/c3411780-c9cc-4596-8221-dbf76eb6cf33" />
-<img width="175" height="100" alt="PwC-PricewaterhouseCoopers-Logo" src="https://github.com/user-attachments/assets/f9079b06-5000-4bd0-a8ad-c49f01d08349" />
+<img width="200" height="100" alt="jpmc" src="https://github.com/user-attachments/assets/c3411780-c9cc-4596-8221-dbf76eb6cf33" />
 
 ### 🎓 Background
 
