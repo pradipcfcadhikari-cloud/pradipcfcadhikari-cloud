@@ -6,7 +6,7 @@ I'm a product manager and graduate student exploring the intersection of compute
 
 I bring a background in business, finance, and product management, with experience building enterprise AI products and working on technology initiatives at **JPMorgan Chase**. I'm currently pursuing an **M.S. in Computer Science & Artificial Intelligence at Boston University** to deepen my understanding of the foundations behind the systems and products I work with.
 
-<img width="900" height="500" alt="product manager" src="https://github.com/user-attachments/assets/236c00c6-eb21-4a82-b43a-04dec0abb385" />
+<img width="900" height="275" alt="pmanager" src="https://github.com/user-attachments/assets/e4a9c528-51b4-4f76-a5bc-46ffc99d03db" />
 
 ###  Background
 
